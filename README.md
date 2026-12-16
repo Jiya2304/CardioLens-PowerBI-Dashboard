@@ -57,7 +57,7 @@ Features:
 - Ejection fraction vs. serum creatinine
 - Interactive filters and reset button
 
-![Patient Overview](screenshots/patient_overview.png)
+![Patient Overview](Screenshots/patient_overview.png)
 
 ### 2. Clinical Factor Analysis
 
@@ -69,7 +69,7 @@ Features:
 - Smoking and patient outcomes
 - Mortality rate comparison across clinical factors
 
-![Clinical Factor Analysis](screenshots/clinical_factor_analysis.png)
+![Clinical Factor Analysis](Screenshots/clinical_factor_analysis.png)
 
 ### 3. Patient Survival Analysis
 
@@ -83,7 +83,7 @@ Features:
 - Patient outcomes by follow-up duration
 - Clinical measurement comparisons
 
-![Patient Survival Analysis](screenshots/patient_survival_analysis.png)
+![Patient Survival Analysis](Screenshots/patient_survival_analysis.png)
 
 ## Key Findings
 
